@@ -1,0 +1,4 @@
+{
+  acknowledged: true,
+  insertedId: ObjectId('67ac6f6857a2512b0ce43269')
+}

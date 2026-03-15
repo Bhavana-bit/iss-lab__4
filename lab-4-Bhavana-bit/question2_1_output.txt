@@ -1,0 +1,74 @@
+[
+{
+    _id: ObjectId('573a1391f29313caabcd79e4'),
+    plot: 'The misadventures of Buster in three separate historical periods.',
+    genres: [ 'Comedy' ],
+    runtime: 63,
+    cast: [
+      'Buster Keaton',
+      'Margaret Leahy',
+      'Wallace Beery',
+      'Joe Roberts'
+    ],
+    poster: 'https://m.media-amazon.com/images/M/MV5BMjI3OTEzODA4NF5BMl5BanBnXkFtZTgwODc0NDIwMjE@._V1_SY1000_SX677_AL_.jpg',
+    title: 'Three Ages',
+    fullplot: 'In his first independently produced feature film Buster tells of love and romance through three historical ages: the Stone Age, the Roman Age, and the Modern Age.',
+    countries: [ 'USA' ],
+    released: ISODate('1923-09-24T00:00:00.000Z'),
+    directors: [ 'Edward F. Cline', 'Buster Keaton' ],
+    writers: [
+      'Clyde Bruckman (story)',
+      'Joseph A. Mitchell (story)',
+      'Jean C. Havez (story)'
+    ],
+    awards: { wins: 0, nominations: 1, text: '1 nomination.' },
+    lastupdated: '2015-08-05 01:02:46.273000000',
+    year: 1923,
+    imdb: { rating: 7.2, votes: 2628, id: 14538 },
+    type: 'movie',
+    tomatoes: {
+      viewer: { rating: 3.6, numReviews: 1412, meter: 77 },
+      dvd: ISODate('1999-11-23T00:00:00.000Z'),
+      critic: { rating: 7.2, numReviews: 8, meter: 100 },
+      lastUpdated: ISODate('2015-08-09T18:36:00.000Z'),
+      rotten: 0,
+      fresh: 8
+    },
+    num_mflix_comments: 0
+  },
+  {
+    _id: ObjectId('573a1391f29313caabcd7a34'),
+    plot: 'A kept woman runs into her one-time fiancè and finds herself torn between love and comfort.',
+    genres: [ 'Drama', 'Romance' ],
+    runtime: 78,
+    rated: 'TV-PG',
+    cast: [
+      'Edna Purviance',
+      'Clarence Geldart',
+      'Carl Miller',
+      'Lydia Knott'
+    ],
+    num_mflix_comments: 1,
+    poster: 'https://m.media-amazon.com/images/M/MV5BZjJiMTU2NGQtNWRkNi00ZjExLWExMTUtMmNkNTU0NzRlMTA3XkEyXkFqcGdeQXVyNjUwNzk3NDc@._V1_SY1000_SX677_AL_.jpg',
+    title: 'A Woman of Paris: A Drama of Fate',
+    fullplot: 'Marie St. Clair believes she has been jilted by her artist fiance Jean when he fails to meet her at the railway station. She goes off to Paris alone. A year later, mistress of wealthy Pierre Revel, she meets Jean again. Misinterpreting events she bounces back and forth between apparent security and true love.',
+    countries: [ 'USA' ],
+    released: ISODate('1923-11-04T00:00:00.000Z'),
+    directors: [ 'Charles Chaplin' ],
+    writers: [ 'Charles Chaplin' ],
+    awards: { wins: 1, nominations: 0, text: '1 win.' },
+    lastupdated: '2015-09-02 00:22:09.303000000',
+    year: 1923,
+    imdb: { rating: 7.1, votes: 3179, id: 14624 },
+    type: 'movie',
+    tomatoes: {
+      viewer: { rating: 3.7, numReviews: 886, meter: 78 },
+      dvd: ISODate('2004-03-02T00:00:00.000Z'),
+      critic: { rating: 7.4, numReviews: 11, meter: 91 },
+      lastUpdated: ISODate('2015-08-23T18:34:44.000Z'),
+      rotten: 1,
+      production: 'Criterion Collection',
+      fresh: 10
+    }
+  }
+]

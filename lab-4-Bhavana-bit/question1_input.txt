@@ -1,0 +1,5 @@
+db.movies.insertOne({ "title": "movie by bhavana", "year": 2025, "genres": ["horror","comedy"],
+...           "runtime": 85,
+...           "director": "sirnellibhavana",
+...           "actors": ["maheshbabu","sreeleela"]
+... })
